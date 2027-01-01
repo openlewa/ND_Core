@@ -35,8 +35,9 @@ Community addons and extensions by [openlewa](https://github.com/openlewa) built
 The resource folder name (as started in `server.cfg`) is the repository name **without** the `OLFW_` prefix.
 
 For one-click server setup see the [txAdmin recipe](https://github.com/openlewa/txadmin-recipe)
-(`https://raw.githubusercontent.com/openlewa/txadmin-recipe/main/nd-main.yaml`) and the
-[Modloader for FiveM](https://github.com/openlewa/Modloader_for_FiveM) tool.
+(`https://raw.githubusercontent.com/openlewa/txadmin-recipe/main/nd-main.yaml`) — it installs
+all 33 OLFW addons automatically with no manual steps — and the
+[Modloader for FiveM](https://github.com/openlewa/Modloader_for_FiveM) tool (mod loader and recipe tools for FiveM).
 
 ### ND Bridge / Core Addons
 
@@ -44,8 +45,8 @@ For one-click server setup see the [txAdmin recipe](https://github.com/openlewa/
 |---|---|---|
 | `nd-pvp-bridge` | [OLFW_nd-pvp-bridge](https://github.com/openlewa/OLFW_nd-pvp-bridge) | ND_Core bridge for the ND-PvP pack |
 | `nd-pvp-consumables` | [OLFW_nd-pvp-consumables](https://github.com/openlewa/OLFW_nd-pvp-consumables) | Food heals, drinks fill stamina/focus, alcohol uses ND_Status; focus slow-mo is key-activated |
-| `nd-pvp-revive` | [OLFW_nd-pvp-revive](https://github.com/openlewa/OLFW_nd-pvp-revive) | Revive system integrated with ND Core *(repo in progress)* |
-| `nd-pvp-vihud` | [OLFW_nd-pvp-vihud](https://github.com/openlewa/OLFW_nd-pvp-vihud) | Pushes ND Core money and needs data into vi-hud *(repo in progress)* |
+| `nd-pvp-revive` | [OLFW_nd-pvp-revive](https://github.com/openlewa/OLFW_nd-pvp-revive) | Hospital respawn and in-place revive without waiting for ambulance |
+| `nd-pvp-vihud` | [OLFW_nd-pvp-vihud](https://github.com/openlewa/OLFW_nd-pvp-vihud) | ND_Core money/character bridge for vi-hud; hunger and thirst stay hidden |
 
 ### PvP Gameplay
 
